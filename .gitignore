@@ -1,0 +1,121 @@
+############################
+# OS junk
+############################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# IntelliJ IDEA / JetBrains
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+############################
+# VS Code (optional)
+############################
+.vscode/
+
+############################
+# Java / Maven build
+############################
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+hs_err_pid*
+replay_pid*
+*.hprof
+
+############################
+# Gradle
+############################
+.gradle/
+build/
+
+############################
+# Spring Boot / runtime files
+############################
+upload-dir/
+uploads/
+storage/
+
+############################
+# Node / React / Vite
+############################
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+.eslintcache
+*.tsbuildinfo
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+############################
+# Env files / secrets
+############################
+.env
+.env.*
+**/.env
+**/.env.*
+
+!.env.example
+!**/.env.example
+
+############################
+# Spring configs with secrets
+############################
+src/main/resources/application-local.yml
+src/main/resources/application-local.properties
+src/main/resources/application-dev.yml
+src/main/resources/application-dev.properties
+src/main/resources/application-secret.yml
+src/main/resources/application-secret.properties
+# main app config (usually contains local secrets)
+src/main/resources/application.yml
+src/main/resources/application.properties
+# allow example configs to be committed
+!src/main/resources/application.example.yml
+!src/main/resources/application.example.properties
+
+############################
+# Frontend local configs
+############################
+frontend/.env
+frontend/.env.*
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/coverage/
+frontend/.eslintcache
+
+############################
+# Misc
+############################
+*.swp
+*.swo
+*.tmp
+*.bak
+
+logs/
